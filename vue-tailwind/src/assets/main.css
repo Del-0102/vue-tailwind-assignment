@@ -1,0 +1,26 @@
+@import './base.css';
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #db7a2f;
+  --color-secondary: #ef4444;
+}
+
+@layer components {
+  .btn-action {
+    @apply rounded px-5 py-2 font-semibold text-white bg-primary hover:opacity-90 transition;
+  }
+
+  .card-ui {
+    @apply flex flex-col gap-4 overflow-hidden bg-[#d3d3d3] shadow-md;
+  }
+}
+
+#app {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
